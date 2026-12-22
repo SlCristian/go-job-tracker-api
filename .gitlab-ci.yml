@@ -1,0 +1,20 @@
+stages:
+  - test
+
+variables:
+  GOFLAGS: "-mod=readonly"
+
+test:
+  stage: test
+  image: golang:1.25-alpine
+  script:
+    - go version
+    - go vet ./...
+    - go test -race -coverprofile=coverage.out ./...
+    - go build ./...
+  coverage: '/total:\s+\(statements\)\s+(\d+\.\d+)%/'
+  artifacts:
+    when: always
+    paths:
+      - coverage.out
+    expire_in: 1 week

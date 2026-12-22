@@ -1,0 +1,15 @@
+# Binaries and test output
+/bin/
+*.exe
+*.test
+*.out
+coverage.out
+
+# Local environment
+.env
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
