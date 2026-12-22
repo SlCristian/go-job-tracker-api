@@ -1,5 +1,7 @@
 # Go Job Tracker API
 
+[![CI](https://github.com/SlCristian/go-job-tracker-api/actions/workflows/ci.yml/badge.svg)](https://github.com/SlCristian/go-job-tracker-api/actions/workflows/ci.yml)
+
 A small REST API to track job applications — built with **Go**, the standard library `net/http` router, `database/sql` and **PostgreSQL**. It supports an in-memory store for quick demos/tests and a PostgreSQL store for persistence.
 
 I built this project to ramp up on Go backend development while modeling a real workflow: tracking applications through the stages `saved → applied → interview → offer / rejected`.
